@@ -1,0 +1,3 @@
+AT-01 PASS: reset boundary flagged
+AT-02 PASS: no-history machine gets a limit note
+AT-03 PASS: missed events at 8 h = 5, at 2 h = 63

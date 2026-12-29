@@ -1,0 +1,4 @@
+model,event_recall,false_alarms_per_day,median_lead_h,test_events,threshold
+Usage-age baseline,0.088,1.91,12.0,114,0.183
+Logistic Regression,0.956,1.56,24.0,114,0.78
+Random Forest,1.0,1.39,24.0,114,0.25
